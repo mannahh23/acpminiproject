@@ -1,0 +1,37 @@
+AI Prompts Used During Development of 2D Graphics Editor
+
+1. Explain how to build a 2D graphics editor in C using stages.
+
+2. Suggest a GitHub development plan for the graphics editor project.
+
+3. Help with code for canvas creation where the user enters rows and columns.
+
+4. Show how to initialize a 2D character array canvas with '_' characters.
+
+5. Show how to display the canvas using a separate function.
+
+6. Explain how to structure the project using functions such as initializeCanvas() and displayCanvas().
+
+7. Explain code for a menu-driven interface in C.
+
+8. Help me with drawing a point on a 2D character canvas.
+
+9. How to implement drawing a rectangle on a 2D character canvas.
+
+10. Explain the method drawing a line on a 2D character canvas.
+
+11. Generate code for drawing a triangle on a 2D character canvas.
+
+12. Generate code for drawing a circle on a 2D character canvas.
+
+13. Generate code for clearing the canvas.
+
+14. How does modifying points on the canvas work?
+
+15. Suggest meaningful Git commit messages for each stage of development.
+
+16. Explain how to compile and run the project using GCC in GitHub Codespaces.
+
+17. Help debug compilation and file naming issues during development.
+
+18. Explain how to organize the project repository for submission.
